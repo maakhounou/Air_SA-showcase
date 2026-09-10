@@ -29,7 +29,9 @@ L'interface web permet aux gestionnaires de l'agence d'administrer globalement l
   <img width="1697" height="935" alt="6" src="https://github.com/user-attachments/assets/7b1ab5b8-09d7-4f3a-b1bb-a4637fffc260" />
   <img width="1696" height="917" alt="1" src="https://github.com/user-attachments/assets/1028f6af-6dff-4e8c-8c12-dfeb6ae13d37" />
   <img width="1692" height="912" alt="3" src="https://github.com/user-attachments/assets/657a2a0a-79bb-4e51-8e2e-ad277acdb30a" />
-  <img width="1687" height="613" alt="2" src="https://github.com/user-attachments/assets/084b48e5-8e39-49ea-8ae0-f3de6e104982" />
+  <img width="1695" height="930" alt="9" src="https://github.com/user-attachments/assets/6637adda-3784-40fe-931d-4c72e5d64b2a" />
+<img width="856" height="797" alt="7" src="https://github.com/user-attachments/assets/c4b73d21-1839-4a53-ae6d-a687c54e69d0" />
+
   <img width="813" height="677" alt="4" src="https://github.com/user-attachments/assets/7aaaed0b-56a7-4392-9dce-e7133048ac4a" />
 
 
