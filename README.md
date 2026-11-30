@@ -18,7 +18,7 @@ L'application mobile native s'adapte dynamiquement selon le profil de l'utilisat
 <img width="300" height="350" alt="Screenshot_20260605_125101_Gallery" src="https://github.com/user-attachments/assets/a87b70bb-0720-41b8-b6d8-d2c0ccf240fd" />
 <img width="300" height="350" alt="Screenshot_20260605_125005_Gallery" src="https://github.com/user-attachments/assets/7c232ea7-1abf-4f20-8f98-c68bfa3f4fcc" />
 <img width="300" height="350" alt="Screenshot_20260605_124933_Gallery" src="https://github.com/user-attachments/assets/a9b638e4-667c-4952-ab89-49e1af5f0618" />
-<img width="576" height="350" alt="photo_2026-11-30_19-35-24" src="https://github.com/user-attachments/assets/d16b73b3-75dc-45d8-8580-4fb9bcf4bc8b" />
+<img width="300" height="350" alt="photo_2026-11-30_19-35-24" src="https://github.com/user-attachments/assets/d16b73b3-75dc-45d8-8580-4fb9bcf4bc8b" />
 <img width="300" height="350" alt="Screenshot_20260605_125224_Gallery" src="https://github.com/user-attachments/assets/0bacdafa-0edb-4368-80a0-9385f476f802" />
 
 
